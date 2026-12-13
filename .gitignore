@@ -2,3 +2,11 @@
 push_swap
 ft_printf/libft/*.a
 ft_printf/*.a
+
+# Material da 42 (subjects e arquivos de suporte) - nao versionar
+*.pdf
+*.tar
+*.tgz
+*.tar.gz
+*.tar.xz
+*.zip
