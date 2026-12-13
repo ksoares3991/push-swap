@@ -4,3 +4,11 @@ ft_printf/libft/*.a
 ft_printf/*.a
 checker_linux
 push_swap_test_inputs_*.txt
+
+# Material da 42 (subjects e arquivos de suporte) - nao versionar
+*.pdf
+*.tar
+*.tgz
+*.tar.gz
+*.tar.xz
+*.zip
